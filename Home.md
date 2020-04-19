@@ -22,7 +22,7 @@ This App is based on Single Activity Navigation. Each Fragment screen is develop
 * `feature_mini_player Module` - This module contains mini player UI/logic code and resource need to display this component. It shows the currently playing audio track.
 
 # Dependency Graph of the Project:
-![AudioBook](/photos/dependencies_graph.png)
+![AudioBook](https://github.com/pravinyo/AudioBook/blob/release/photos/dependencies_graph.png)
 
 ## Special thanks
 - Librivox for providing contents as in public domain
